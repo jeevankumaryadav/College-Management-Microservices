@@ -1,0 +1,21 @@
+{
+  "name": "college-management-system",
+  "version": "1.0.0",
+  "description": "College Management System using Microservices",
+  "main": "services/api-gateway/server.js",
+  "scripts": {
+    "start": "node server.js",
+    "gateway": "node services/api-gateway/server.js",
+    "students": "node services/server.js students",
+    "faculty": "node services/server.js faculty",
+    "attendance": "node services/server.js attendance",
+    "courses": "node services/server.js courses",
+    "results": "node services/server.js results"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "http-proxy-middleware": "^4.2.2",
+    "mongoose": "^8.9.5"
+  }
+}
